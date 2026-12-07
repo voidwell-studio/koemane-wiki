@@ -1,0 +1,27 @@
+---
+const { t } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const lang = Astro.currentLocale === 'pt-BR' ? 'pt-br' : Astro.url.pathname.includes('/pt-br/') ? 'pt-br' : Astro.url.pathname.includes('/ja/') ? 'ja' : 'en';
+const cards = [['boneca', 'items'], ['sal', 'how-to-play'], ['teto', 'koemane']];
+---
+<div class="k-home not-content">
+  <section class="k-hero" style={`background-image:linear-gradient(0deg,#17171a,transparent 40%),linear-gradient(90deg,#17171a 6%,rgba(23,23,26,.35) 55%,transparent),url(${base}/img/koemane.jpg)`}>
+    <div class="k-kanji" lang="ja">声真似</div>
+    <p class="k-title">KOEMANE</p>
+    <p class="k-lead">{t.lead}</p>
+    <a class="k-btn k-main" href="https://voidwell-studio.itch.io/koemane">{t.download}</a>
+    <a class="k-btn" href="https://youtu.be/0iNWWWEZEMY">{t.trailer}</a>
+  </section>
+  <div class="k-itch">
+    <iframe title="KOEMANE no itch.io" frameborder="0" src="https://itch.io/embed/5439469?linkback=true&amp;bg_color=222228&amp;fg_color=dcd8d0&amp;link_color=b0302a&amp;border_color=3a3a42" width="552" height="167"><a href="https://voidwell-studio.itch.io/koemane">KOEMANE by Voidwell Studio</a></iframe>
+  </div>
+  <h2 class="k-h2">{t.section}</h2>
+  <div class="k-cards">
+    {cards.map(([img, slug], i) => (
+      <a class="k-card" href={`${base}/${lang}/${slug}/`}>
+        <img src={`${base}/img/${img}.jpg`} alt="" />
+        <span><b>{t.cards[i][0]}</b><small>{t.cards[i][1]}</small></span>
+      </a>
+    ))}
+  </div>
+</div>

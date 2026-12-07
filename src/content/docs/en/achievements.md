@@ -1,0 +1,41 @@
+---
+title: "Achievements"
+---
+
+There are **18** achievements, saved only on your device. They do not count in Exploration mode. The list is also in the game menu.
+
+## Modes and challenges
+
+| | Achievement | How to earn it |
+|---|---|---|
+| 易 | Easy survivor | Escape in Easy mode. |
+| 普 | Survivor | Escape in Normal mode. |
+| 難 | Hard survivor | Escape in Hard mode. |
+| 夢 | Nightmare | Escape in Nightmare mode. |
+| 隠 | Unseen | Escape with no captures (Normal or harder). |
+| 消 | No flame | Escape with "No lantern" on (Normal or harder). |
+| 黙 | Without the okami | Escape with "No okami hints" on (Normal or harder). |
+| 暗 | In the dark | Escape with "Darker" on (Normal or harder). |
+
+## During a game
+
+| | Achievement | How to earn it |
+|---|---|---|
+| 三 | Three doors open | In a single run, open the front door, complete the altar and free the roof exit. |
+| 集 | Collector | Pick up all 9 key items in a single run. |
+| 危 | So close | Escape with only 1 chance left. |
+| 逃 | Shaken off | Make the Koemane lose you in a chase 3 times in a single run. |
+| 嘘 | She said it was here | Enter the room named by a false okami hint. |
+
+<details>
+<summary>Endings (spoiler)</summary>
+
+| | Achievement | How to earn it |
+|---|---|---|
+| 雪 | Escape through the snow | Finish through the front door ending. |
+| 屋 | Over the roof | Finish through the roof ending. |
+| 声 | The voice returned | Finish by sealing the Koemane. |
+| 喰 | She has your voice | Reach the bad ending. |
+| 道 | Every path | Complete the 3 escape endings. |
+
+</details>

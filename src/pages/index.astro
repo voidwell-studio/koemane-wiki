@@ -1,0 +1,8 @@
+---
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const alvo = `${base}/en/home/`;
+---
+<!doctype html>
+<meta charset="utf-8" />
+<meta http-equiv="refresh" content={`0; url=${alvo}`} />
+<a href={alvo}>KOEMANE Wiki</a>
