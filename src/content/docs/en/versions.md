@@ -24,11 +24,21 @@ The big update.
 - Crawls on the ceiling inside large rooms.
 
 ### Achievements, sound and visuals
-- 18 achievements, saved on your device.
+- 20 achievements, saved on your device.
 - New lines for Sora, the okami and the Koemane.
 - Separate voice volume control.
 - Entering a hiding spot sounds different when running, walking or crouching.
 - Blood on the edges of your vision, growing with each capture.
+
+### Endings and scenes
+- Six endings: three exits and three bad endings, picked without repeating the last one.
+- Opening, waking and ending scenes remade, with subtitles for every line.
+
+### Also
+- After a capture, Sora only reappears in rooms you have already explored.
+- Items no longer get stuck inside closets.
+- Loading screen with tips, trivia and village stories.
+- New icon.
 
 ### Removed
 - Go stones.

@@ -2,7 +2,7 @@
 title: "Achievements"
 ---
 
-There are **18** achievements, saved only on your device. They do not count in Exploration mode. The list is also in the game menu.
+There are **20** achievements, saved only on your device. They do not count in Exploration mode. The list is also in the game menu.
 
 ## Modes and challenges
 
@@ -26,16 +26,18 @@ There are **18** achievements, saved only on your device. They do not count in E
 | 危 | So close | Escape with only 1 chance left. |
 | 逃 | Shaken off | Make the Koemane lose you in a chase 3 times in a single run. |
 | 嘘 | She said it was here | Enter the room named by a false okami hint. |
+| 形 | In your place | Get caught while holding the doll and be saved by it. |
 
 <details>
 <summary>Endings (spoiler)</summary>
 
 | | Achievement | How to earn it |
 |---|---|---|
-| 雪 | Escape through the snow | Finish through the front door ending. |
-| 屋 | Over the roof | Finish through the roof ending. |
-| 声 | The voice returned | Finish by sealing the Koemane. |
-| 喰 | She has your voice | Reach the bad ending. |
+| 雪 | Until they call again | Finish through the front door ending. |
+| 屋 | The mother who calls | Finish through the roof ending. |
+| 声 | The voices come back | Finish by sealing the Koemane. |
+| 喰 | She has your voice | Reach a bad ending. |
+| 噂 | Every legend | See all 3 bad endings. |
 | 道 | Every path | Complete the 3 escape endings. |
 
 </details>

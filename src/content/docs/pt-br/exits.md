@@ -14,7 +14,7 @@ Esta página conta como escapar. Cada saída fica fechada até você abrir.
 1. Arranque as 3 tábuas com o martelo. A casa toda ouve.
 2. Solte a corrente com a chave preta.
 3. Destranque com a chave vermelha.
-4. Abra a porta e **corra até a cerca**. Ela vem atrás.
+4. Abra a porta e **saia da casa**.
 
 As três primeiras etapas podem ser feitas em qualquer ordem, e o progresso fica salvo na partida.
 
@@ -33,7 +33,7 @@ As três primeiras etapas podem ser feitas em qualquer ordem, e o progresso fica
 </details>
 
 <details>
-<summary>Saída 3: selar a Koemane (final verdadeiro)</summary>
+<summary>Saída 3: selar a Koemane</summary>
 
 **Itens:** vara de bambu, suzu do altar, ofuda e espelho de bronze.
 

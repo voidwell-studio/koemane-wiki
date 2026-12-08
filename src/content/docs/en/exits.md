@@ -14,7 +14,7 @@ This page explains how to escape. Each exit stays closed until you open it.
 1. Pry off the 3 boards with the hammer. The whole house hears it.
 2. Release the chain with the black key.
 3. Unlock with the red key.
-4. Open the door and **run to the fence**. She comes after you.
+4. Open the door and **step out of the house**.
 
 The first three steps can be done in any order, and your progress stays for that game.
 
@@ -33,7 +33,7 @@ The first three steps can be done in any order, and your progress stays for that
 </details>
 
 <details>
-<summary>Exit 3: seal the Koemane (true ending)</summary>
+<summary>Exit 3: seal the Koemane</summary>
 
 **Items:** bamboo pole, altar suzu, ofuda and bronze mirror.
 

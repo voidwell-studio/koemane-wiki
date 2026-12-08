@@ -35,7 +35,9 @@ There is no bar on screen: listen to her **breathing**. When stamina runs out, S
 
 ## Captures
 
-Being caught does not end the game right away. You have a limited number of captures, which depends on the [mode](../modes/). On the last one, the game is over.
+Being caught does not end the game right away. You have a limited number of captures, which depends on the [mode](../modes/). On the last one, the game is over, with one of three bad endings.
+
+After a capture, Sora wakes in a hiding place in a **room you have already explored**. The item in her hand drops where she was caught; if she was hiding, it drops outside the hiding place.
 
 ## What the screen does not show
 

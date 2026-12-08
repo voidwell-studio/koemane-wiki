@@ -93,29 +93,55 @@ The house tells what happened to others:
 </details>
 
 <details>
-<summary>Ending: Escape through the snow</summary>
+<summary>Ending: Until they call again</summary>
 
-Through the front door. Sora runs to the road and looks back once. From the doorway, the okami's voice calls. Sora walks on. She escapes, but the voice remains.
+Through the front door. Sora runs into the snow, hears the okami's voice and looks back once. In the lit doorway the Koemane listens and does not come out. The door stays open, and Sora disappears into the white of the blizzard.
 
-</details>
-
-<details>
-<summary>Ending: Over the roof</summary>
-
-Through the storeroom window. Sora climbs down the rope into the snow and sees the mask at the open window. The house waits for the next guest.
+> They say a girl arrived in the village alone. Ever since, when someone calls her name, she waits for them to call it again.
 
 </details>
 
 <details>
-<summary>True ending: The voice returned</summary>
+<summary>Ending: The mother who calls</summary>
 
-By sealing the Koemane at the altar. The mask appears trapped in the mirror's bronze, and the stolen voices leave as small lights. The last one is warm, with no echo: *"Thank you, Sora... Everything is all right now."* The snow stops and dawn comes.
+Through the storeroom window. Sora climbs down the rope, falls into the deep snow and picks up her lantern. A few footprints later she hears the call and looks up: the mask is at the window.
+
+> They say that, in that house, a mother still calls for her daughter. Those who know the road cover their ears. Those who don't climb up to help.
 
 </details>
 
 <details>
-<summary>Bad ending: Now she has your voice too</summary>
+<summary>Ending: The voices come back</summary>
 
-By using up your last capture. A traveller knocks three times, and from inside comes Sora's voice: *"I'm coming to open…"*. The cycle goes on.
+By sealing the Koemane at the altar. The mask is trapped in the mirror's bronze and the stolen voices leave like breath in the cold. The last one is warm and enters the lantern that was the okami's: *"Thank you, Sora... Everything is all right now."* The sun rises, and outside the flame goes out.
+
+> They say that, on that morning, the whole village heard people who had not come home in many winters say goodbye.
+
+</details>
+
+<details>
+<summary>Bad ending: Twice</summary>
+
+Sora wakes in her futon, as in the beginning, and hears her own voice answer the door. When she reaches for the lantern, the hand that appears is not hers.
+
+> They say that, on that night, the girl woke up twice. Only one of those times was it her.
+
+</details>
+
+<details>
+<summary>Bad ending: The inn never closes</summary>
+
+The next morning a traveller walks up the path and knocks three times. From inside comes Sora's voice: *"I'm coming to open…"*. He goes in.
+
+> They say the inn never closes. There is always someone waiting behind the door.
+
+</details>
+
+<details>
+<summary>Bad ending: The song</summary>
+
+Someone passing on the road at night stops to hear the song from a lit window. The shadow on the paper stands up, far too tall.
+
+> They say you should never stop to listen to the song that comes from the lit window.
 
 </details>

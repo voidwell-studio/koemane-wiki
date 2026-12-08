@@ -93,29 +93,55 @@ A casa conta o que aconteceu com outros:
 </details>
 
 <details>
-<summary>Final: Fuga pela neve</summary>
+<summary>Final: Até chamarem outra vez</summary>
 
-Pela porta da frente. Sora corre até a estrada e olha para trás uma vez. Da porta, a voz da okami a chama. Ela segue em frente. Sora escapa, mas a voz continua.
+Pela porta da frente. Sora corre pela neve, ouve a voz da okami e olha para trás uma vez. No vão aceso, a Koemane escuta e não sai. A porta continua aberta, e Sora some no branco da nevasca.
 
-</details>
-
-<details>
-<summary>Final: Pelo telhado</summary>
-
-Pela janela do depósito. Sora desce pela corda até a neve e vê a máscara na janela aberta. A casa fica esperando o próximo hóspede.
+> Dizem que uma menina chegou sozinha à vila. Desde então, quando chamam o nome dela, ela espera chamarem outra vez.
 
 </details>
 
 <details>
-<summary>Final verdadeiro: A voz devolvida</summary>
+<summary>Final: A mãe que chama</summary>
 
-Selando a Koemane no altar. A máscara aparece presa no bronze do espelho, e as vozes roubadas saem como pequenas luzes. A última é quente e sem eco: *"Obrigada, Sora... Agora está tudo bem."* A neve para e amanhece.
+Pela janela do depósito. Sora desce pela corda, cai na neve funda e pega a lanterna. Depois das primeiras pegadas, ouve o chamado e olha para cima: a máscara está na janela.
+
+> Dizem que, naquela casa, uma mãe ainda chama pela filha. Quem conhece a estrada tapa os ouvidos. Quem não conhece, sobe para ajudar.
 
 </details>
 
 <details>
-<summary>Final ruim: Agora ela também tem a sua voz</summary>
+<summary>Final: As vozes de volta</summary>
 
-Ao gastar a última captura. Um viajante bate três vezes, e de dentro vem a voz da Sora: *"Já vou abrir…"*. O ciclo continua.
+Selando a Koemane no altar. A máscara fica presa no bronze do espelho e as vozes roubadas saem como hálito no frio. A última é quente e entra na lanterna que era da okami: *"Obrigada, Sora... Agora está tudo bem."* O sol nasce, e lá fora a chama se apaga.
+
+> Dizem que, naquela manhã, a vila inteira ouviu gente que não voltava para casa havia muitos invernos dizer adeus.
+
+</details>
+
+<details>
+<summary>Final ruim: Duas vezes</summary>
+
+Sora acorda no futon, como no começo, e ouve a própria voz atender a porta. Quando vai pegar a lanterna, a mão que aparece não é a dela.
+
+> Dizem que, naquela noite, a menina acordou duas vezes. Só uma delas era ela.
+
+</details>
+
+<details>
+<summary>Final ruim: A pousada não fecha</summary>
+
+Na manhã seguinte, um viajante sobe a trilha e bate três vezes. De dentro vem a voz da Sora: *"Já vou abrir…"*. Ele entra.
+
+> Dizem que a pousada nunca fecha. Há sempre alguém esperando atrás da porta.
+
+</details>
+
+<details>
+<summary>Final ruim: A cantiga</summary>
+
+Alguém passa pela estrada à noite e para para ouvir a cantiga que vem de uma janela acesa. A sombra no papel se levanta, alta demais.
+
+> Dizem que não se deve parar para ouvir a cantiga que vem da janela acesa.
 
 </details>

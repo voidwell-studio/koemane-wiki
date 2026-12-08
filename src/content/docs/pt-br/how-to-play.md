@@ -35,7 +35,9 @@ Não há barra na tela: preste atenção na **respiração**. Quando o fôlego a
 
 ## Capturas
 
-Ser pego não encerra o jogo na hora. Você tem um número limitado de capturas, que depende do [modo](../modes/). Na última, o jogo acaba.
+Ser pego não encerra o jogo na hora. Você tem um número limitado de capturas, que depende do [modo](../modes/). Na última, o jogo acaba, com um de três finais ruins.
+
+Depois de uma captura, a Sora acorda num esconderijo de um **cômodo que você já explorou**. O item que estava na mão cai onde ela foi pega; se ela estava escondida, cai do lado de fora do esconderijo.
 
 ## O que a tela não mostra
 
