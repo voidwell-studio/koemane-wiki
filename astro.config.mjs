@@ -57,7 +57,8 @@ export default defineConfig({
                         "hiding",
                         "map",
                         "puzzles",
-                        "koemane"
+                        "koemane",
+                        "tips"
                 ]
         },
         {
